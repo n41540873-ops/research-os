@@ -1,0 +1,19 @@
+{
+  "project_name": "Legendre conjecture",
+  "research_field": "Analytic and elementary number theory",
+  "exact_problem": "For every positive integer n, prove that there is at least one prime p satisfying n^2 < p < (n+1)^2.",
+  "main_objective": "Investigate genuinely distinct proof strategies, identify the strongest unresolved subproblems, and produce only rigorously verified results.",
+  "known_results": [
+    "The conjecture is unproved.",
+    "A symmetric interval form is that (n+1)^2-n^2=2n+1.",
+    "Related results on prime gaps provide upper bounds much larger than the conjectured bound."
+  ],
+  "previous_attempts": [],
+  "unresolved_questions": [
+    "Can the conjecture follow from an unconditional effective bound for prime gaps?",
+    "Are there weighted-sieve or explicit-formula approaches that improve the required gap bound?"
+  ],
+  "classifications": ["VERIFIED", "PROMISING", "REJECTED", "OPEN", "KNOWN"],
+  "attempt_limit": 100,
+  "status": "initialized"
+}

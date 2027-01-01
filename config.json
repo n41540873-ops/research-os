@@ -1,0 +1,22 @@
+{
+  "providers": {
+    "chatgpt": {
+      "credential": "OPENAI_API_KEY",
+      "model": "gpt-4.1",
+      "enabled": true
+    },
+    "claude": {
+      "credential": "ANTHROPIC_API_KEY",
+      "model": "claude-sonnet-4-20250514",
+      "enabled": true
+    },
+    "gemini": {
+      "credential": "GEMINI_API_KEY",
+      "model": "gemini-2.5-pro",
+      "enabled": true
+    }
+  },
+  "round_limit": 100,
+  "allow_api_calls": false,
+  "timeout_seconds": 120
+}
